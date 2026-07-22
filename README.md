@@ -4,6 +4,8 @@ Autonomous Search & Rescue system for a nano-quadrotor operating in a simulated 
 
 Built as a bachelor's thesis project at the Technical University "Gheorghe Asachi" of Iași, Faculty of Automatic Control and Computer Engineering.
 
+![Demo](Demo_mission.gif)
+
 ---
 
 ## What it does
